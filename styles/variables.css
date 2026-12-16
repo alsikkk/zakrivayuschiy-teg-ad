@@ -1,0 +1,35 @@
+/* Цветовая тема проекта */
+:root {
+    --main-font: "inter-Variable", sans-serif;
+    --accent-font: "PresStart2P", sans-serif;
+    --font-weight-bold: 700;
+    --font-weight-regular: 400;
+
+    --themes-background: #ffffff;
+    --themes-main-color: #000000;
+    --background-color:
+        repeating-linear-gradient(
+            0deg,
+            rgba(0, 0, 0, 0.055) 0,
+            rgba(0, 0, 0, 0.055) 1px,
+            transparent 1px,
+            transparent 4px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.055) 0,
+            rgba(0, 0, 0, 0.055) 1px,
+            transparent 1px,
+            transparent 4px
+        ),
+        linear-gradient(135deg, #dedede, #cfcfcf);
+
+    --heart-contour: #e9eaff;
+    --heart-main-body: #ff5ca8;
+    --heart-core: #ffffff;
+    --heart-sparks: #ff5ca8;
+
+    --accent-color: #5de1f2;
+    --accent-secondary: #a78bfa;
+    --card-shadow: rgba(3, 7, 22, 0.28);
+}
